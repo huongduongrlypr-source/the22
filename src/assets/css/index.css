@@ -1,0 +1,152 @@
+@import 'tailwindcss';
+
+@theme {
+    --animate-spin-fast: spin 0.9s linear infinite;
+}
+
+@layer base {
+    * {
+        @apply focus:outline-none;
+        font-family: Helvetica, Arial, sans-serif;
+    }
+
+    *::-webkit-scrollbar {
+        display: none;
+        width: 0;
+        height: 0;
+    }
+
+    *::-webkit-scrollbar-track {
+        display: none;
+    }
+
+    *::-webkit-scrollbar-thumb {
+        display: none;
+    }
+
+    /* Ẩn scrollbar cho Firefox */
+    * {
+        scrollbar-width: none;
+        -ms-overflow-style: none;
+    }
+
+    html,
+    body {
+        scroll-behavior: smooth;
+        text-rendering: optimizeLegibility;
+    }
+
+    @media (prefers-color-scheme: dark) {
+        :root {
+            color-scheme: light;
+        }
+    }
+
+    @media (prefers-color-scheme: light) {
+        :root {
+            color-scheme: light;
+        }
+    }
+
+    button,
+    label,
+    summary,
+    [role='button'] {
+        @apply cursor-pointer select-none;
+    }
+
+    input[type='checkbox'],
+    input[type='radio'] {
+        @apply appearance-auto;
+    }
+
+    input::-webkit-outer-spin-button,
+    input::-webkit-inner-spin-button {
+        @apply appearance-none;
+    }
+
+    input[type='number'] {
+        @apply appearance-none;
+        appearance: textfield;
+        -moz-appearance: textfield;
+    }
+
+    img,
+    video,
+    canvas,
+    svg {
+        @apply block h-auto max-w-full;
+    }
+
+    img {
+        @apply pointer-events-none select-none;
+    }
+
+    a {
+        @apply no-underline;
+    }
+
+    textarea {
+        @apply resize-none;
+    }
+
+    /* Ngăn zoom khi nhập trên mobile - đảm bảo tất cả input có font ít nhất 16px */
+    input[type='text'],
+    input[type='email'],
+    input[type='number'],
+    input[type='password'],
+    input[type='tel'],
+    textarea,
+    select,
+    input {
+        font-size: 16px !important;
+    }
+
+    /* Xử lý đặc biệt cho Safari trên mobile */
+    @supports (-webkit-touch-callout: none) {
+        input[type='text'],
+        input[type='email'],
+        input[type='number'],
+        input[type='password'],
+        input[type='tel'],
+        textarea,
+        select,
+        input {
+            font-size: 16px !important;
+        }
+    }
+}
+
+/* CSS bổ sung ngoài layer để đảm bảo override tất cả styles */
+input[type='text'],
+input[type='email'],
+input[type='number'],
+input[type='password'],
+input[type='tel'],
+input[type='search'],
+textarea,
+select,
+input {
+    font-size: 16px !important;
+}
+
+/* Đặc biệt cho IntlTelInput component */
+.iti__tel-input,
+.iti input,
+.iti input[type='tel'],
+.iti__selected-flag,
+.iti__country-list {
+    font-size: 16px !important;
+}
+
+/* Đảm bảo select dropdown không bị zoom */
+select,
+select option {
+    font-size: 16px !important;
+}
+
+/* Đảm bảo tất cả input trong form modal đều có font 16px */
+.input input,
+.input textarea {
+    font-size: 16px !important;
+}
