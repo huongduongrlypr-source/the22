@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Huyhi/Desktop/th%E1%BA%BB%202/src/app/not-found.tsx"],"sourcesContent":["import type { FC } from 'react';\n\nconst NotFound: FC = () => {\n    return <></>;\n};\n\nexport default NotFound;\n"],"names":[],"mappings":";;;;;;AAEA,MAAM,WAAe;IACjB,qBAAO;AACX;uCAEe","debugId":null}}]
+}

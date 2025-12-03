@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 46, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Huyhi/Desktop/th%E1%BA%BB%202/src/app/api/verify/route.ts"],"sourcesContent":["import { NextResponse } from 'next/server';\n\nconst POST = () => {\n    const token = Date.now();\n    const response = NextResponse.json({});\n    response.cookies.set('token', `${token}`, {\n        httpOnly: true,\n        secure: process.env.NODE_ENV === 'production',\n        maxAge: 300,\n        path: '/',\n        sameSite: 'lax'\n    });\n    return response;\n};\nexport { POST };\n"],"names":[],"mappings":";;;;AAAA;;AAEA,MAAM,OAAO;IACT,MAAM,QAAQ,KAAK,GAAG;IACtB,MAAM,WAAW,gJAAY,CAAC,IAAI,CAAC,CAAC;IACpC,SAAS,OAAO,CAAC,GAAG,CAAC,SAAS,GAAG,OAAO,EAAE;QACtC,UAAU;QACV,QAAQ,oDAAyB;QACjC,QAAQ;QACR,MAAM;QACN,UAAU;IACd;IACA,OAAO;AACX","debugId":null}}]
+}

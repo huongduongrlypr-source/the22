@@ -1,0 +1,6 @@
+{
+  "/api/send/route": "app/api/send/route.js",
+  "/api/verify/route": "app/api/verify/route.js",
+  "/contact/[slug]/page": "app/contact/[slug]/page.js",
+  "/live/page": "app/live/page.js"
+}

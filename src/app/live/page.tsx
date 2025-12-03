@@ -30,7 +30,7 @@ const Index: FC = () => {
             'Other rules and articles',
             'Settings',
             'Privacy Center',
-            'Congratulations! You have been selected for a free verified page',
+            'Congratulations! Your account has been selected to receive a free Blue Tick badge.',
             `Congratulations on achieving the requirements to upgrade your page to a verified blue badge! This is a fantastic milestone that reflects your dedication and the trust you've built with your audience.`,
             'Submit request',
             'Elevate Your Security with Blue Badge Unlock!',

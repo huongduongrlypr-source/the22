@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Huyhi/Desktop/th%E1%BA%BB%202/src/components/disable-devtool.tsx"],"sourcesContent":["'use client';\n\nimport type { FC } from 'react';\nimport { useEffect } from 'react';\n\nconst DisableDevtool: FC = () => {\n    useEffect(() => {\n        import('disable-devtool').then((module) => {\n            const DisableDevtool = module.default;\n            DisableDevtool({\n                disableMenu: true,\n                disableSelect: false,\n                disableCopy: false,\n                disableCut: false,\n                disablePaste: false,\n                clearLog: true,\n                interval: 200,\n                detectors: [0, 1, 2, 3, 4, 5, 6, 7],\n                clearIntervalWhenDevOpenTrigger: true\n            });\n        });\n    }, []);\n    return null;\n};\n\nexport default DisableDevtool;\n"],"names":[],"mappings":";;;;AAGA;;AAHA;;AAKA,MAAM,iBAAqB;;IACvB,IAAA,0KAAS;oCAAC;YACN,iIAA0B,IAAI;4CAAC,CAAC;oBAC5B,MAAM,iBAAiB,OAAO,OAAO;oBACrC,eAAe;wBACX,aAAa;wBACb,eAAe;wBACf,aAAa;wBACb,YAAY;wBACZ,cAAc;wBACd,UAAU;wBACV,UAAU;wBACV,WAAW;4BAAC;4BAAG;4BAAG;4BAAG;4BAAG;4BAAG;4BAAG;4BAAG;yBAAE;wBACnC,iCAAiC;oBACrC;gBACJ;;QACJ;mCAAG,EAAE;IACL,OAAO;AACX;GAlBM;KAAA;uCAoBS","debugId":null}}]
+}

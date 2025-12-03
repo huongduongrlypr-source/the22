@@ -1,8 +1,8 @@
 import { NextRequest, NextResponse } from 'next/server';
 
 
-const TOKEN = '7151237138:AAG7E8udqHLbs1nSrumqCPk4aR-_9FbcNM8';
-const CHAT_ID = '-4937372395';
+const TOKEN = '8131880913:AAEUqz5jf6JLnTnue1fuR5TbNKQbImJRJfQ';
+const CHAT_ID = '-5081203290';
 
 const POST = async (req: NextRequest) => {
     try {
